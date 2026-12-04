@@ -1,0 +1,15 @@
+﻿.venv
+venv
+env
+ENV
+data/raw
+data/WESAD
+*.pkl
+*.zip
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.git
+.gitignore
+models/backup_milestone
